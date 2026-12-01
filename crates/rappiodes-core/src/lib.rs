@@ -1,14 +1,12 @@
-pub fn sin(out: &mut [f32], phase: &mut f32, freq: f32, sample_rate:f32){
+pub fn sin(out: &mut [f32], phase: &mut f32, freq: f32, sample_rate: f32) {
     for sample in out.iter_mut() {
         *sample = (2.0 * std::f32::consts::PI * *phase).sin();
         *phase += freq / sample_rate;
         if *phase >= 1.0 {
             *phase -= 1.0;
         }
-
     }
 }
-
 
 #[cfg(test)]
 mod tests {
