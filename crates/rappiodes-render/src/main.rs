@@ -1,6 +1,6 @@
 fn main() {
     let sample_rate = 48000.0;
-    let mut buffer = [0.0f32; 48000];
+    let mut buffer = [0.0f32; 96000];
     let mut phase = 0.0;
 
     rappiodes_core::sin(&mut buffer, &mut phase, 440.0, sample_rate);
