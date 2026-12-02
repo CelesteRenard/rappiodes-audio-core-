@@ -12,7 +12,7 @@ fn main() {
         sample_format: hound::SampleFormat::Float,
     };
 
-    let mut writer = hound::WavWriter::create("sine.wav", spec).unwrap();
+    let mut writer = hound::WavWriter::create("la440.wav", spec).unwrap();
     for sample in buffer.iter() {
         writer.write_sample(*sample).unwrap();
     }
